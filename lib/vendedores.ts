@@ -48,24 +48,12 @@ export const vendedores = [
     "label": "Santiago Jerez"
   },
   {
-    "value": "90352181",
-    "label": "Luisina Ledesma"
-  },
-  {
-    "value": "MAQUEIRA, SOL",
-    "label": "Sol Maqueira"
-  },
-  {
     "value": "90350892",
     "label": "Juan Melendez"
   },
   {
     "value": "ORTIZ, NICOLAS",
     "label": "Nicolas Ortiz"
-  },
-  {
-    "value": "91211720",
-    "label": "Franco Paez"
   },
   {
     "value": "88961912",
@@ -104,10 +92,6 @@ export const vendedores = [
     "label": "Tomas Ezequiel Spiegelman"
   },
   {
-    "value": "91211731",
-    "label": "Franco Diaz"
-  },
-  {
     "value": "90352184",
     "label": "Jacqueline Marcatelli"
   },
@@ -144,9 +128,14 @@ export const vendedores = [
     "label": "Valentina Schultheis"
   },
   {
-    "value": "102326883",
-    "label": "Julio Vergara"
+    "value": "105845110",
+    "label": "Lucas Andrade"
+  },
+  {
+    "value": "104564410",
+    "label": "Gabriel Cabrera"
   }
+
 ];
 
 
